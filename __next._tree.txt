@@ -1,0 +1,4 @@
+:HL["./assets/static/chunks/2nji9wuw2s2ho.css","style"]
+:HL["https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Tajawal:wght@300;400;500;700;800&family=Cinzel+Decorative:wght@400;700;900&family=Great+Vibes&display=swap","style"]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"g4UKq8RKh4ek61dxkx1OV","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
